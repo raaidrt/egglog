@@ -94,6 +94,7 @@ repository = { workspace = true }
 keywords = { workspace = true }
 license = { workspace = true }
 readme = { workspace = true }
+autobenches = false
 
 [[bench]]
 name = "ci_benchmarking"

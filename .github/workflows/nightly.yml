@@ -7,6 +7,9 @@ on:
 
 jobs:
   nightly-benchmark:
+    permissions:
+      contents: read
+      id-token: write # OIDC auth for CodSpeed
     runs-on: ubuntu-latest
     steps:
       - run: echo "CARGO_INCREMENTAL=0" >> "$GITHUB_ENV"
@@ -19,7 +22,8 @@ jobs:
           cd egglog-benchmarks
           git checkout 4e9061a2c3cf19cc070261e0f486e49439c20c22
       - uses: Swatinem/rust-cache@v2
-      - run: cargo codspeed build nightly_benchmarking -m walltime
-      - uses: CodSpeedHQ/action@v3
+      - run: cargo codspeed build nightly_benchmarking
+      - uses: CodSpeedHQ/action@v4
         with:
-          run: cargo codspeed run nightly_benchmarking -m walltime
+          run: cargo codspeed run nightly_benchmarking
+          mode: simulation
