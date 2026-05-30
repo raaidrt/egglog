@@ -4,7 +4,7 @@
     <img alt="Web Demo" src="https://img.shields.io/badge/-web demo-blue"></a>
 <a href="https://egraphs-good.github.io/egglog/docs/egglog">
     <img alt="Main Branch Documentation" src="https://img.shields.io/badge/docs-main-blue"></a>
-<a href="https://codspeed.io/egraphs-good/egglog">
+<a href="https://codspeed.io/raaidrt/egglog?utm_source=badge">
     <img src="https://img.shields.io/endpoint?url=https://codspeed.io/badge.json" alt="CodSpeed Badge"/></a>
 <a href="https://egraphs.zulipchat.com/#narrow/stream/375765-egglog">
     <img src="https://img.shields.io/badge/zulip-join%20chat-blue" alt="Zulip Chat"/></a>
